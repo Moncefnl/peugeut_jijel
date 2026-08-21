@@ -1,0 +1,144 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * PEUGEOT TENNOUN — Automotive premium design system.
+ *
+ * Dark-first theme: deep metallic charcoal backgrounds, Peugeot electric
+ * blue accents, and clean white typography. Supports Latin and Arabic scripts.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+
+  /* Automotive surface palette */
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-peugeot-blue: var(--peugeot-blue);
+  --color-peugeot-blue-glow: var(--peugeot-blue-glow);
+  --color-metallic: var(--metallic);
+  --color-metallic-light: var(--metallic-light);
+
+  --font-sans: "Inter", "Noto Sans Arabic", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+
+  /* Dark automotive base */
+  --background: oklch(0.145 0.015 264);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.195 0.02 264);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.195 0.02 264);
+  --popover-foreground: oklch(0.98 0 0);
+
+  /* Peugeot electric blue primary */
+  --primary: oklch(0.62 0.185 240);
+  --primary-foreground: oklch(0.98 0 0);
+
+  --secondary: oklch(0.24 0.025 264);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.24 0.025 264);
+  --muted-foreground: oklch(0.72 0.03 264);
+  --accent: oklch(0.24 0.025 264);
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 12%);
+  --ring: oklch(0.62 0.185 240);
+
+  /* Extended automotive palette */
+  --surface: oklch(0.165 0.018 264);
+  --surface-elevated: oklch(0.215 0.025 264);
+  --surface-subtle: oklch(0.125 0.012 264);
+  --peugeot-blue: oklch(0.62 0.185 240);
+  --peugeot-blue-glow: oklch(0.72 0.22 240);
+  --metallic: oklch(0.45 0.02 264);
+  --metallic-light: oklch(0.65 0.025 264);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Arabic script optimizations */
+  [lang="ar"] {
+    font-family: "Noto Sans Arabic", "Inter", system-ui, sans-serif;
+    line-height: 1.7;
+  }
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@utility container-tight {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-tight {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-tight {
+    padding-inline: 2rem;
+  }
+}
