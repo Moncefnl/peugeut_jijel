@@ -1,29 +1,47 @@
-# Welcome to your Lovable project
+# Peugeot Tennoun — Jijel Services
 
-This project was built with [Lovable](https://lovable.dev).
+A bilingual (English / Arabic) automotive service and dealership web application for **Peugeot Tennoun (Jijel Services)** in Jijel, Algeria. Built with React, TypeScript, and Vite, the application showcases vehicle models, certified maintenance and repair services, local contact details, and direct booking/inquiry actions.
 
-## Build with Lovable
+## Key Features
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+* **Bilingual Interface (EN / AR):** Seamless presentation combining English and Arabic labels, headings, and actions tailored to local customers in Jijel.
+* **Service & Vehicle Showcase:** Highlights certified maintenance services, genuine parts, model exploration (`Explore Models`), and maintenance booking (`Book Service`).
+* **Local Dealership & Contact Access:** Displays location reference (`RP5R+2CF, Jijel, Algeria`), direct phone number (`034 47 36 52`), and quick navigation across `Home`, `About`, `Services`, `Location`, and `Reviews`.
+* **Modern Component Architecture:** Structured with TypeScript, Vite, Tailwind CSS / UI components (`components.json`), ESLint, and Prettier.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Tech Stack
 
-## Development
+* **Frontend:** React, TypeScript, Vite
+* **Tooling & Runtime:** Bun (`bun.lock`, `bunfig.toml`), npm, ESLint, Prettier
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Project Structure
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```text
+peugeot_jijel/
+├── base/               # Base project modules and utilities
+├── public/             # Static public assets
+├── src/                # Application source code, components, and views
+├── components.json     # UI component configuration
+├── eslint.config.js    # Linting rules
+├── .prettierrc         # Code formatting rules
+├── package.json        # Dependencies and scripts
+├── tsconfig.json       # TypeScript configuration
+└── vite.config.ts      # Vite build and dev server configuration
 ```
+Getting Started
+Prerequisites
+Node.js (v18+ recommended) or Bun
 
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Installation & Development
+## Using Bun:
+    bun install
+    bun run dev
+## Or using npm:
+    npm install
+    npm run dev
+## Production Build
+    bun run build
+    # or
+    npm run build
+## Author
+  Moncef Boucheloukh — GitHub @Moncefnl
